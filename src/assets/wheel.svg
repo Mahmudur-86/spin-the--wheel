@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Outer decorative ring -->
+  <circle cx="100" cy="100" r="98" fill="#14532d" stroke="#fbbf24" stroke-width="4"/>
+
+  <!-- 8 segments -->
+  <path d="M100 100 L100 5 A95 95 0 0 1 167.17 32.83 Z"  fill="#16a34a"/>
+  <path d="M100 100 L167.17 32.83 A95 95 0 0 1 195 100 Z" fill="#fbbf24"/>
+  <path d="M100 100 L195 100 A95 95 0 0 1 167.17 167.17 Z" fill="#16a34a"/>
+  <path d="M100 100 L167.17 167.17 A95 95 0 0 1 100 195 Z" fill="#fbbf24"/>
+  <path d="M100 100 L100 195 A95 95 0 0 1 32.83 167.17 Z"  fill="#16a34a"/>
+  <path d="M100 100 L32.83 167.17 A95 95 0 0 1 5 100 Z"   fill="#fbbf24"/>
+  <path d="M100 100 L5 100 A95 95 0 0 1 32.83 32.83 Z"    fill="#16a34a"/>
+  <path d="M100 100 L32.83 32.83 A95 95 0 0 1 100 5 Z"    fill="#fbbf24"/>
+
+  <!-- Divider lines -->
+  <line x1="100" y1="100" x2="100"    y2="5"      stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="100" y1="100" x2="167.17" y2="32.83"  stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="100" y1="100" x2="195"    y2="100"    stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="100" y1="100" x2="167.17" y2="167.17" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="100" y1="100" x2="100"    y2="195"    stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="100" y1="100" x2="32.83"  y2="167.17" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="100" y1="100" x2="5"      y2="100"    stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="100" y1="100" x2="32.83"  y2="32.83"  stroke="#fbbf24" stroke-width="2.5"/>
+
+  <!-- Segment labels -->
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="white" transform="rotate(-22.5,100,100)">🎁</text>
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d" transform="rotate(22.5,100,100)">💰</text>
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="white" transform="rotate(67.5,100,100)">🎉</text>
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d" transform="rotate(112.5,100,100)">⭐</text>
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="white" transform="rotate(157.5,100,100)">🏆</text>
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d" transform="rotate(202.5,100,100)">🎊</text>
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="white" transform="rotate(247.5,100,100)">💎</text>
+  <text x="100" y="38"  text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d" transform="rotate(292.5,100,100)">🌟</text>
+
+  <!-- Centre hub -->
+  <circle cx="100" cy="100" r="16" fill="#fbbf24" stroke="#14532d" stroke-width="3"/>
+  <circle cx="100" cy="100" r="7"  fill="#14532d"/>
+
+  <!-- Pointer -->
+  <polygon points="100,2 93,20 107,20" fill="#ef4444" stroke="#fbbf24" stroke-width="1.5"/>
+</svg>

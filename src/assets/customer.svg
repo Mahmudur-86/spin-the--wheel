@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Gold ring background -->
+  <circle cx="60" cy="60" r="57" fill="#1a2e1a" stroke="#fbbf24" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="50" fill="#14532d" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- Body -->
+  <ellipse cx="60" cy="92" rx="26" ry="16" fill="#16a34a"/>
+
+  <!-- Head -->
+  <circle cx="60" cy="52" r="21" fill="#86efac"/>
+
+  <!-- Eyes -->
+  <circle cx="52" cy="50" r="3.5" fill="#14532d"/>
+  <circle cx="68" cy="50" r="3.5" fill="#14532d"/>
+  <circle cx="53" cy="49" r="1.2" fill="white"/>
+  <circle cx="69" cy="49" r="1.2" fill="white"/>
+
+  <!-- Smile -->
+  <path d="M50 61 Q60 72 70 61" stroke="#14532d" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Gold crown -->
+  <polygon points="60,16 55,26 44,22 50,32 70,32 76,22 65,26"
+    fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="60" cy="16" r="3"   fill="#f59e0b"/>
+  <circle cx="44" cy="22" r="2.5" fill="#f59e0b"/>
+  <circle cx="76" cy="22" r="2.5" fill="#f59e0b"/>
+
+  <!-- Ticket in hand -->
+  <rect x="72" y="68" width="18" height="10" rx="2" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="76" y1="71" x2="86" y2="71" stroke="#14532d" stroke-width="1.5"/>
+  <line x1="76" y1="74" x2="83" y2="74" stroke="#14532d" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Dark ring background -->
+  <circle cx="60" cy="60" r="57" fill="#1c1917" stroke="#fbbf24" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="50" fill="#292524" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- Body / suit -->
+  <ellipse cx="60" cy="92" rx="26" ry="16" fill="#44403c"/>
+  <rect x="48" y="74" width="24" height="20" rx="3" fill="#44403c"/>
+
+  <!-- Shirt + tie -->
+  <rect x="55" y="74" width="10" height="20" rx="1" fill="#e7e5e4"/>
+  <polygon points="60,76 57,84 60,90 63,84" fill="#fbbf24"/>
+
+  <!-- Head -->
+  <circle cx="60" cy="50" r="21" fill="#d6d3d1"/>
+
+  <!-- Eyes -->
+  <circle cx="52" cy="48" r="3.5" fill="#1c1917"/>
+  <circle cx="68" cy="48" r="3.5" fill="#1c1917"/>
+  <circle cx="53" cy="47" r="1.2" fill="white"/>
+  <circle cx="69" cy="47" r="1.2" fill="white"/>
+
+  <!-- Neutral expression -->
+  <line x1="51" y1="60" x2="69" y2="60" stroke="#1c1917" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Gear badge (admin symbol) -->
+  <circle cx="60" cy="18" r="9" fill="#fbbf24" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="60" cy="18" r="4" fill="#1c1917"/>
+  <!-- Gear teeth -->
+  <rect x="58.5" y="8"  width="3" height="4" rx="1" fill="#fbbf24"/>
+  <rect x="58.5" y="24" width="3" height="4" rx="1" fill="#fbbf24"/>
+  <rect x="48"   y="16.5" width="4" height="3" rx="1" fill="#fbbf24"/>
+  <rect x="68"   y="16.5" width="4" height="3" rx="1" fill="#fbbf24"/>
+</svg>
